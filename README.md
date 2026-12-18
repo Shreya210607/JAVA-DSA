@@ -9,6 +9,7 @@
 | [0011-container-with-most-water](https://github.com/Shreya210607/JAVA-DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Shreya210607/JAVA-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0015-3sum/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Shreya210607/JAVA-DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0055-jump-game](https://github.com/Shreya210607/JAVA-DSA/tree/main/0055-jump-game/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -39,6 +40,7 @@
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Shreya210607/JAVA-DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0015-3sum/) | Medium |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Shreya210607/JAVA-DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
