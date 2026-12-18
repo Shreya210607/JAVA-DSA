@@ -5,6 +5,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/Shreya210607/JAVA-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0055-jump-game](https://github.com/Shreya210607/JAVA-DSA/tree/main/0055-jump-game/) | Medium |
 ## Dynamic Programming
@@ -23,4 +24,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Shreya210607/JAVA-DSA/tree/main/0014-longest-common-prefix/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0001-two-sum/) | Easy |
 <!---LeetCode Topics End-->
