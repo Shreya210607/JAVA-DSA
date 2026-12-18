@@ -8,6 +8,7 @@
 | [0001-two-sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/Shreya210607/JAVA-DSA/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Shreya210607/JAVA-DSA/tree/main/0014-longest-common-prefix/) | Easy |
+| [0015-3sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0015-3sum/) | Medium |
 | [0055-jump-game](https://github.com/Shreya210607/JAVA-DSA/tree/main/0055-jump-game/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -36,8 +37,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Shreya210607/JAVA-DSA/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0015-3sum/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/Shreya210607/JAVA-DSA/tree/main/0013-roman-to-integer/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0015-3sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0015-3sum/) | Medium |
 <!---LeetCode Topics End-->
