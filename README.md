@@ -30,6 +30,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/Shreya210607/JAVA-DSA/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Shreya210607/JAVA-DSA/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/Shreya210607/JAVA-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/Shreya210607/JAVA-DSA/tree/main/0020-valid-parentheses/) | Easy |
@@ -41,6 +42,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0001-two-sum/) | Easy |
+| [0012-integer-to-roman](https://github.com/Shreya210607/JAVA-DSA/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Shreya210607/JAVA-DSA/tree/main/0013-roman-to-integer/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -52,6 +54,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/Shreya210607/JAVA-DSA/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Shreya210607/JAVA-DSA/tree/main/0013-roman-to-integer/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
