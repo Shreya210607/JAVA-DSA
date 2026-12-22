@@ -17,6 +17,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shreya210607/JAVA-DSA/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Shreya210607/JAVA-DSA/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0704-binary-search](https://github.com/Shreya210607/JAVA-DSA/tree/main/0704-binary-search/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -122,6 +123,7 @@
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Shreya210607/JAVA-DSA/tree/main/0035-search-insert-position/) | Easy |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
+| [0704-binary-search](https://github.com/Shreya210607/JAVA-DSA/tree/main/0704-binary-search/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
