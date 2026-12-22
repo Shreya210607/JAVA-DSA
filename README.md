@@ -123,9 +123,14 @@
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Shreya210607/JAVA-DSA/tree/main/0035-search-insert-position/) | Easy |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
+| [0374-guess-number-higher-or-lower](https://github.com/Shreya210607/JAVA-DSA/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/Shreya210607/JAVA-DSA/tree/main/0704-binary-search/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/Shreya210607/JAVA-DSA/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 <!---LeetCode Topics End-->
