@@ -22,6 +22,7 @@
 | [0704-binary-search](https://github.com/Shreya210607/JAVA-DSA/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shreya210607/JAVA-DSA/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Shreya210607/JAVA-DSA/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
+| [2089-find-target-indices-after-sorting-array](https://github.com/Shreya210607/JAVA-DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -78,6 +79,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0015-3sum/) | Medium |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
+| [2089-find-target-indices-after-sorting-array](https://github.com/Shreya210607/JAVA-DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shreya210607/JAVA-DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -137,6 +139,7 @@
 | [0374-guess-number-higher-or-lower](https://github.com/Shreya210607/JAVA-DSA/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/Shreya210607/JAVA-DSA/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shreya210607/JAVA-DSA/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [2089-find-target-indices-after-sorting-array](https://github.com/Shreya210607/JAVA-DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
