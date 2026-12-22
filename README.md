@@ -65,6 +65,7 @@
 | [0009-palindrome-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/Shreya210607/JAVA-DSA/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Shreya210607/JAVA-DSA/tree/main/0013-roman-to-integer/) | Easy |
+| [0069-sqrtx](https://github.com/Shreya210607/JAVA-DSA/tree/main/0069-sqrtx/) | Easy |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -123,6 +124,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Shreya210607/JAVA-DSA/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/Shreya210607/JAVA-DSA/tree/main/0069-sqrtx/) | Easy |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/Shreya210607/JAVA-DSA/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/Shreya210607/JAVA-DSA/tree/main/0704-binary-search/) | Easy |
@@ -134,4 +136,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/Shreya210607/JAVA-DSA/tree/main/0374-guess-number-higher-or-lower/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/Shreya210607/JAVA-DSA/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
