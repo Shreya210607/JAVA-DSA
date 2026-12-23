@@ -19,6 +19,7 @@
 | [0049-group-anagrams](https://github.com/Shreya210607/JAVA-DSA/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/Shreya210607/JAVA-DSA/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/Shreya210607/JAVA-DSA/tree/main/0055-jump-game/) | Medium |
+| [0075-sort-colors](https://github.com/Shreya210607/JAVA-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shreya210607/JAVA-DSA/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
@@ -80,6 +81,7 @@
 | [0027-remove-element](https://github.com/Shreya210607/JAVA-DSA/tree/main/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shreya210607/JAVA-DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Shreya210607/JAVA-DSA/tree/main/0042-trapping-rain-water/) | Hard |
+| [0075-sort-colors](https://github.com/Shreya210607/JAVA-DSA/tree/main/0075-sort-colors/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -93,6 +95,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/Shreya210607/JAVA-DSA/tree/main/0049-group-anagrams/) | Medium |
+| [0075-sort-colors](https://github.com/Shreya210607/JAVA-DSA/tree/main/0075-sort-colors/) | Medium |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shreya210607/JAVA-DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shreya210607/JAVA-DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -203,4 +206,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Shreya210607/JAVA-DSA/tree/main/0053-maximum-subarray/) | Medium |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/Shreya210607/JAVA-DSA/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/Shreya210607/JAVA-DSA/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
