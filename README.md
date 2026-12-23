@@ -15,6 +15,7 @@
 | [0035-search-insert-position](https://github.com/Shreya210607/JAVA-DSA/tree/main/0035-search-insert-position/) | Easy |
 | [0042-trapping-rain-water](https://github.com/Shreya210607/JAVA-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/Shreya210607/JAVA-DSA/tree/main/0045-jump-game-ii/) | Medium |
+| [0049-group-anagrams](https://github.com/Shreya210607/JAVA-DSA/tree/main/0049-group-anagrams/) | Medium |
 | [0055-jump-game](https://github.com/Shreya210607/JAVA-DSA/tree/main/0055-jump-game/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shreya210607/JAVA-DSA/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0239-sliding-window-maximum/) | Hard |
@@ -50,6 +51,7 @@
 | [0020-valid-parentheses](https://github.com/Shreya210607/JAVA-DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shreya210607/JAVA-DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/Shreya210607/JAVA-DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0049-group-anagrams](https://github.com/Shreya210607/JAVA-DSA/tree/main/0049-group-anagrams/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/Shreya210607/JAVA-DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shreya210607/JAVA-DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Trie
@@ -62,6 +64,7 @@
 | [0001-two-sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0001-two-sum/) | Easy |
 | [0012-integer-to-roman](https://github.com/Shreya210607/JAVA-DSA/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Shreya210607/JAVA-DSA/tree/main/0013-roman-to-integer/) | Easy |
+| [0049-group-anagrams](https://github.com/Shreya210607/JAVA-DSA/tree/main/0049-group-anagrams/) | Medium |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Shreya210607/JAVA-DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shreya210607/JAVA-DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -86,6 +89,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0015-3sum/) | Medium |
+| [0049-group-anagrams](https://github.com/Shreya210607/JAVA-DSA/tree/main/0049-group-anagrams/) | Medium |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shreya210607/JAVA-DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shreya210607/JAVA-DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
