@@ -26,6 +26,7 @@
 | [0485-max-consecutive-ones](https://github.com/Shreya210607/JAVA-DSA/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0704-binary-search](https://github.com/Shreya210607/JAVA-DSA/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shreya210607/JAVA-DSA/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/Shreya210607/JAVA-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Shreya210607/JAVA-DSA/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shreya210607/JAVA-DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Dynamic Programming
@@ -161,6 +162,7 @@
 | [0374-guess-number-higher-or-lower](https://github.com/Shreya210607/JAVA-DSA/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0704-binary-search](https://github.com/Shreya210607/JAVA-DSA/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shreya210607/JAVA-DSA/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/Shreya210607/JAVA-DSA/tree/main/0875-koko-eating-bananas/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shreya210607/JAVA-DSA/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
