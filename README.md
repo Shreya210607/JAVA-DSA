@@ -29,6 +29,7 @@
 | [0045-jump-game-ii](https://github.com/Shreya210607/JAVA-DSA/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/Shreya210607/JAVA-DSA/tree/main/0055-jump-game/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shreya210607/JAVA-DSA/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/Shreya210607/JAVA-DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -45,6 +46,7 @@
 | [0014-longest-common-prefix](https://github.com/Shreya210607/JAVA-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/Shreya210607/JAVA-DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shreya210607/JAVA-DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/Shreya210607/JAVA-DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shreya210607/JAVA-DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
@@ -57,6 +59,7 @@
 | [0012-integer-to-roman](https://github.com/Shreya210607/JAVA-DSA/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Shreya210607/JAVA-DSA/tree/main/0013-roman-to-integer/) | Easy |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
+| [2262-total-appeal-of-a-string](https://github.com/Shreya210607/JAVA-DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shreya210607/JAVA-DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
