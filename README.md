@@ -26,6 +26,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0032-longest-valid-parentheses](https://github.com/Shreya210607/JAVA-DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0045-jump-game-ii](https://github.com/Shreya210607/JAVA-DSA/tree/main/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/Shreya210607/JAVA-DSA/tree/main/0055-jump-game/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shreya210607/JAVA-DSA/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
@@ -46,6 +47,7 @@
 | [0014-longest-common-prefix](https://github.com/Shreya210607/JAVA-DSA/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/Shreya210607/JAVA-DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shreya210607/JAVA-DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0032-longest-valid-parentheses](https://github.com/Shreya210607/JAVA-DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/Shreya210607/JAVA-DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shreya210607/JAVA-DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Trie
@@ -88,10 +90,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Shreya210607/JAVA-DSA/tree/main/0020-valid-parentheses/) | Easy |
+| [0032-longest-valid-parentheses](https://github.com/Shreya210607/JAVA-DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Shreya210607/JAVA-DSA/tree/main/0020-valid-parentheses/) | Easy |
+| [0032-longest-valid-parentheses](https://github.com/Shreya210607/JAVA-DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
