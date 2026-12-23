@@ -16,6 +16,7 @@
 | [0042-trapping-rain-water](https://github.com/Shreya210607/JAVA-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/Shreya210607/JAVA-DSA/tree/main/0045-jump-game-ii/) | Medium |
 | [0049-group-anagrams](https://github.com/Shreya210607/JAVA-DSA/tree/main/0049-group-anagrams/) | Medium |
+| [0053-maximum-subarray](https://github.com/Shreya210607/JAVA-DSA/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/Shreya210607/JAVA-DSA/tree/main/0055-jump-game/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shreya210607/JAVA-DSA/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/Shreya210607/JAVA-DSA/tree/main/0239-sliding-window-maximum/) | Hard |
@@ -31,6 +32,7 @@
 | [0032-longest-valid-parentheses](https://github.com/Shreya210607/JAVA-DSA/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0042-trapping-rain-water](https://github.com/Shreya210607/JAVA-DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/Shreya210607/JAVA-DSA/tree/main/0045-jump-game-ii/) | Medium |
+| [0053-maximum-subarray](https://github.com/Shreya210607/JAVA-DSA/tree/main/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/Shreya210607/JAVA-DSA/tree/main/0055-jump-game/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Shreya210607/JAVA-DSA/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/Shreya210607/JAVA-DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
@@ -195,4 +197,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Shreya210607/JAVA-DSA/tree/main/0042-trapping-rain-water/) | Hard |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/Shreya210607/JAVA-DSA/tree/main/0053-maximum-subarray/) | Medium |
 <!---LeetCode Topics End-->
