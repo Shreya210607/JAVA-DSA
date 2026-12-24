@@ -92,6 +92,7 @@
 | [0013-roman-to-integer](https://github.com/Shreya210607/JAVA-DSA/tree/main/0013-roman-to-integer/) | Easy |
 | [0069-sqrtx](https://github.com/Shreya210607/JAVA-DSA/tree/main/0069-sqrtx/) | Easy |
 | [0268-missing-number](https://github.com/Shreya210607/JAVA-DSA/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/Shreya210607/JAVA-DSA/tree/main/0319-bulb-switcher/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -218,4 +219,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Shreya210607/JAVA-DSA/tree/main/0075-sort-colors/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Shreya210607/JAVA-DSA/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
